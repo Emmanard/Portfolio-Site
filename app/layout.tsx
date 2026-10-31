@@ -13,7 +13,7 @@ const serif = Instrument_Serif({
 
 const title = "Emmanuel Omunizua | Full-Stack & React Native Engineer";
 const description =
-  "Full-stack and React Native engineer with three years in production. Backend and mobile engineer: APIs, job queues, payments and React Native apps, including three live apps for a US-founded delivery platform.";
+  "Full-stack and React Native engineer with three years in production. Primary engineer on the API and the apps for a US-founded delivery platform.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://emmanuel-omunizua.vercel.app"),
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     siteName: "Emmanuel Omunizua Portfolio",
     images: [
       {
-        url: "/og-image-v4.jpg",
+        url: "/og-image-v5.jpg",
         width: 1200,
         height: 630,
         alt: "Emmanuel Omunizua — Full-Stack & React Native Engineer",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/og-image-v4.jpg"],
+    images: ["/og-image-v5.jpg"],
   },
   icons: { icon: "/omini-logo.jpg" },
 };

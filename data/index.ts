@@ -6,7 +6,7 @@ export const profile = {
   role: "Full-Stack & React Native Engineer",
   location: "Lagos, Nigeria (WAT, UTC+1)",
   summary:
-    "Three years in production. I'm a backend and mobile engineer: APIs, job queues, payments and React Native apps, including three live apps for a US-founded delivery platform. I've also shipped a Gemini-powered chat feature to production.",
+    "Three years in production. I'm a primary engineer on the API and the apps for a US-founded delivery platform, working with the CEO, CTO, and the rest of the team, and I've had 50+ pull requests merged into open-source fintech and Stellar projects, from idempotent payments to a transactional outbox.",
   email: "emmanuelomunizua@gmail.com",
   cv: "/Emmanuel_Omunizua_FullStackEngineer_CV.pdf",
   links: {
@@ -40,7 +40,7 @@ export const mestra = {
   kind: "Food delivery & logistics platform",
   role: "Lead React Native & Full-Stack Engineer · Mestranow",
   intro:
-    "Three production mobile apps and the API behind them. I'm a primary engineer on the API and the apps, working with the CEO, the CTO and the rest of the team.",
+    "Three production mobile apps, a Next.js admin console and the API behind all of them. I'm a primary engineer on the API and the apps, working with the CEO, CTO, and the rest of the team.",
   points: [
     "Push delivery on BullMQ with per-recipient idempotency keys, so each FCM notification is processed exactly once.",
     "Order lifecycle as a server-enforced state machine, with live dispatch to drivers over Socket.IO.",
@@ -149,49 +149,167 @@ export const projects = [
 ];
 
 export const proof = [
-  { value: "3", label: "Production mobile apps live on iOS and Android" },
+  { value: "3", label: "Production mobile apps shipped on iOS and Android" },
   {
     value: "0",
     label: "Double-bookings across 100+ concurrent sessions on EventWave",
   },
-  { value: "5", label: "Merged open-source pull requests in Aframp" },
+  { value: "54", label: "Merged open-source pull requests across 11 projects" },
   { value: "65 → 90+", label: "Lighthouse score lifted on a client web app (Vorbtech)" },
 ];
 
-export const openSourceContributions = [
-  {
-    title: "Offline network resilience",
-    description:
-      "Bounded, deduplicated retries and idempotent order sync, behind non-blocking offline banners.",
-    prUrl: "https://github.com/kellymusk/Aframp/pull/388",
-    tech: "TypeScript · React · Jest",
-  },
-  {
-    title: "Network errors vs auth failures",
-    description:
-      "Session refresh now separates a network failure from an authentication failure, with tests.",
-    prUrl: "https://github.com/kellymusk/Aframp/pull/769",
-    tech: "TypeScript · React · Jest",
-  },
-  {
-    title: "Live Stellar network status",
-    description: "A live network status indicator for the wallet feature.",
-    prUrl: "https://github.com/kellymusk/Aframp/pull/778",
-    tech: "TypeScript · React",
-  },
-  {
-    title: "PWA install prompt",
-    description: "Install prompt for mobile browsers.",
-    prUrl: "https://github.com/kellymusk/Aframp/pull/571",
-    tech: "TypeScript · Next.js",
-  },
-  {
-    title: "Mobile bottom navigation",
-    description: "Responsive bottom navigation bar for mobile viewports.",
-    prUrl: "https://github.com/kellymusk/Aframp/pull/570",
-    tech: "TypeScript · React · Tailwind",
-  },
-];
+// Verified against GitHub (merged PRs by Emmanard, 2026-10-31): 54 merged PRs
+// into 11 other projects owned by 10 maintainers, 24 Apr to 20 Oct 2026.
+// Each description restates what the PR itself says it does.
+export const openSource = {
+  stats: [
+    { value: "54", label: "merged pull requests" },
+    { value: "11", label: "open-source projects" },
+    { value: "10", label: "maintainers" },
+    { value: "Apr – Oct 2026", label: "all merged" },
+  ],
+  allUrl:
+    "https://github.com/search?q=author%3AEmmanard+is%3Apr+is%3Amerged&type=pullrequests",
+  groups: [
+    {
+      title: "Payments reliability",
+      items: [
+        {
+          title: "Transactional outbox for reliable event publishing",
+          repo: "mobile-money",
+          description:
+            "Writes domain events to an outbox table in the same database transaction as the business change, then a worker publishes them with at-least-once delivery.",
+          url: "https://github.com/sublime247/mobile-money/pull/2084",
+        },
+        {
+          title: "Redlock-backed idempotency for payments and webhooks",
+          repo: "mobile-money",
+          description:
+            "Duplicate payment and webhook requests can no longer execute twice.",
+          url: "https://github.com/sublime247/mobile-money/pull/2389",
+        },
+        {
+          title: "Database pool health recovery",
+          repo: "mobile-money",
+          description:
+            "Handles dropped Postgres connections and server restarts without crashing, draining dead connections and recovering the pool.",
+          url: "https://github.com/sublime247/mobile-money/pull/2082",
+        },
+      ],
+    },
+    {
+      title: "Mobile money and compliance",
+      items: [
+        {
+          title: "M-Pesa STK Push and MTN MoMo integration",
+          repo: "Aframp",
+          description:
+            "Mobile money providers, payment API routes with Zod validation, and country-aware payment method selection.",
+          url: "https://github.com/kellymusk/Aframp/pull/206",
+        },
+        {
+          title: "Multi-tier KYC limits",
+          repo: "mobile-money",
+          description:
+            "Enforces daily KYC-tier limits when a transaction is created, with a clear 403 and upgrade instructions.",
+          url: "https://github.com/sublime247/mobile-money/pull/1761",
+        },
+        {
+          title: "Database audit trails",
+          repo: "mobile-money",
+          description:
+            "Trigger-based audit logging of compliance document status changes, with records that can't be updated or deleted.",
+          url: "https://github.com/sublime247/mobile-money/pull/1759",
+        },
+        {
+          title: "Travel Rule compliance (FATF Rec 16)",
+          repo: "Aframp-backend",
+          description: "Travel Rule compliance in the Rust backend.",
+          url: "https://github.com/kellymusk/Aframp-backend/pull/520",
+        },
+        {
+          title: "Centralized log redaction",
+          repo: "mobile-money",
+          description:
+            "Strips secrets and sensitive keys from logs, including nested objects and errors, to prevent leakage.",
+          url: "https://github.com/sublime247/mobile-money/pull/752",
+        },
+      ],
+    },
+    {
+      title: "Real-time and performance",
+      items: [
+        {
+          title: "WebSocket server for live remittance status",
+          repo: "SwiftRemit",
+          description:
+            "Socket.IO server with JWT auth and per-remittance rooms that pushes every status change in real time.",
+          url: "https://github.com/Haroldwonder/SwiftRemit/pull/505",
+        },
+        {
+          title: "Shared Redis cache for exchange rates",
+          repo: "Aframp",
+          description:
+            "Replaced per-request and process-local caching with a shared Redis cache, cutting repeated upstream calls across serverless instances.",
+          url: "https://github.com/kellymusk/Aframp/pull/387",
+        },
+        {
+          title: "Caching layer and CDN integration",
+          repo: "Aframp-backend",
+          description:
+            "Write-through invalidation, admin purge and stats endpoints, and CDN middleware with ETags.",
+          url: "https://github.com/kellymusk/Aframp-backend/pull/521",
+        },
+      ],
+    },
+    {
+      title: "Product and frontend",
+      items: [
+        {
+          title: "Offline network resilience",
+          repo: "Aframp",
+          description:
+            "Offline detection, cached page data, service-worker rate caching, and safe retries after reconnecting.",
+          url: "https://github.com/kellymusk/Aframp/pull/388",
+        },
+        {
+          title: "PWA install prompt",
+          repo: "Aframp",
+          description:
+            "Add-to-Home-Screen banner from the second visit, with separate instructions for iOS Safari.",
+          url: "https://github.com/kellymusk/Aframp/pull/571",
+        },
+        {
+          title: "Live Stellar network status",
+          repo: "Aframp",
+          description:
+            "Network health indicator in the wallet sidebar, polling every 60 seconds.",
+          url: "https://github.com/kellymusk/Aframp/pull/778",
+        },
+      ],
+    },
+    {
+      title: "Observability and tooling",
+      items: [
+        {
+          title: "Alert deduplication and grouping engine",
+          repo: "sorolens",
+          description:
+            "Stops a flapping contract from flooding notifications by deduplicating and grouping alerts.",
+          url: "https://github.com/sorolens/sorolens/pull/454",
+        },
+        {
+          title: "OpenAPI spec generated from Zod schemas",
+          repo: "mobile-money",
+          description:
+            "Builds the API spec at runtime from the existing Zod schemas and serves it with Swagger UI.",
+          url: "https://github.com/sublime247/mobile-money/pull/749",
+        },
+      ],
+    },
+  ],
+};
+
 
 export const skills = {
   strong: [
@@ -255,10 +373,8 @@ export const workExperience = [
     period: "Nov 2025 – Present",
     kind: "Remote, contract",
     points: [
-      "Primary engineer on a Node.js, Express, Prisma and PostgreSQL API serving three production apps and an admin console, working with the CEO, CTO and the wider team.",
-      "Built push notification delivery on BullMQ with per-recipient idempotency keys, so each notification is processed exactly once.",
+      "Primary engineer on the Node.js, Express, Prisma and PostgreSQL API and the three production apps, working with the CEO, CTO, and the rest of the team.",
       "Moved all three apps from Expo push to FCM with zero downtime, reaching a 98% delivery rate.",
-      "Built the Razorpay and RazorpayX refund and driver payout flows, with idempotency safeguards.",
       "Contributed to a production security review and shipped the fixes.",
       "Helped deploy the marketing site on AWS.",
     ],
