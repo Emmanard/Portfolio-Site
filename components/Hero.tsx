@@ -3,10 +3,10 @@ import Reveal from "./Reveal";
 import Typed from "./Typed";
 
 const facts = [
-  ["Now", "Lead React Native & Full-Stack Engineer, Mestranow"],
-  ["Owns", "API, job queues, payments, admin console, 3 mobile apps"],
+  ["Now", "React Native & Full-Stack Engineer, Mestranow"],
+  ["Focus", "API, payments, job queues, 3 mobile apps"],
   ["Writes", "TypeScript · React · Next.js · React Native · Node.js"],
-  ["Works", "Remote and async from Lagos (WAT, UTC+1)"],
+  ["Based", "Remote and async from Lagos (WAT, UTC+1)"],
 ];
 
 // Only the headline and the name on the card type themselves out; the rest of

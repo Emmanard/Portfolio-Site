@@ -6,7 +6,7 @@ export const profile = {
   role: "Full-Stack & React Native Engineer",
   location: "Lagos, Nigeria (WAT, UTC+1)",
   summary:
-    "Three years in production. I own the API, job queues, payments, admin console and three live mobile apps for a US-founded delivery platform, and I've shipped a Gemini-powered chat feature to production.",
+    "Three years in production. I'm a primary engineer on the API, payments and three live mobile apps for a US-founded delivery platform, working with the CEO, CTO and the wider team, and I've shipped a Gemini-powered chat feature to production.",
   email: "emmanuelomunizua@gmail.com",
   cv: "/Emmanuel_Omunizua_FullStackEngineer_CV.pdf",
   links: {
@@ -38,9 +38,9 @@ export const worksWith = [
 export const mestra = {
   title: "Mestra",
   kind: "Food delivery & logistics platform",
-  role: "Lead React Native & Full-Stack Engineer · Mestranow",
+  role: "React Native & Full-Stack Engineer · Mestranow",
   intro:
-    "Three production mobile apps, a Next.js admin console and the API behind all of them. I'm the sole owner of the backend and work directly with the CEO and CTO.",
+    "Three production mobile apps and the API behind them. I'm a primary engineer on the API and the apps, working with the CEO, the CTO and the rest of the team.",
   points: [
     "Push delivery on BullMQ with per-recipient idempotency keys, so each FCM notification is processed exactly once.",
     "Order lifecycle as a server-enforced state machine, with live dispatch to drivers over Socket.IO.",
@@ -48,6 +48,12 @@ export const mestra = {
     "Expo EAS over-the-air updates and Sentry crash monitoring across the apps.",
   ],
   stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL", "Socket.IO"],
+  // Supplied by Prashanth Banappagari (Mestranow CTO) on 2026-10-31.
+  quote: {
+    text: "Emmanuel has been one of the main engineers on Mestra, across the three apps and the API. He took on production work that had to be right - push notifications, payments and driver payouts, and the order flow - and he writes clearly enough that the rest of the team can review and plan around him. His delivery has been dependable.",
+    name: "Prashanth Banappagari",
+    title: "CTO, Mestranow",
+  },
   apps: [
     {
       name: "Restaurant Owner",
@@ -75,9 +81,9 @@ export const projects = [
   {
     title: "Mestranow Landing Page",
     tag: "Web · Company site",
-    des: "Public landing site for Mestranow, the company behind the Mestra apps. Deployed on AWS EC2 behind nginx and PM2.",
+    des: "Public landing site for Mestranow, the company behind the Mestra apps. I helped deploy it on AWS.",
     img: "/mestranow-landing.jpg",
-    stack: ["AWS EC2", "nginx", "PM2"],
+    stack: ["AWS"],
     links: [{ label: "Live site", href: "https://mestranow.com/" }],
   },
   {
@@ -149,10 +155,10 @@ export const projects = [
 ];
 
 export const proof = [
-  { value: "3", label: "Production mobile apps shipped on iOS and Android" },
+  { value: "3", label: "Production mobile apps live on iOS and Android" },
   {
-    value: "76",
-    label: "Item production security audit, including an SSRF fix",
+    value: "0",
+    label: "Double-bookings across 100+ concurrent sessions on EventWave",
   },
   { value: "5", label: "Merged open-source pull requests in Aframp" },
   { value: "65 → 90+", label: "Lighthouse score lifted on a client web app (Vorbtech)" },
@@ -250,15 +256,15 @@ export const principles = [
 
 export const workExperience = [
   {
-    role: "Lead React Native & Full-Stack Engineer",
+    role: "React Native & Full-Stack Engineer",
     company: "Mestranow",
     period: "Nov 2025 – Present",
     kind: "Remote, contract",
     points: [
-      "Sole owner of a Node.js, Express, Prisma and PostgreSQL API serving three production apps and a Next.js admin console.",
-      "Moved all three apps from Expo push to FCM with zero downtime, an estimated 98% delivery rate.",
-      "Found and fixed an SSRF hole in an image-fetch endpoint during a 76-item production security audit.",
-      "Deployed the admin console and mestranow.com to AWS EC2 behind nginx and PM2, with S3 storage under profile-based IAM.",
+      "Primary engineer on a Node.js, Express, Prisma and PostgreSQL API serving three production apps and an admin console, working with the CEO, CTO and the wider team.",
+      "Built push notification delivery on BullMQ with idempotency keys, and moved all three apps from Expo push to FCM.",
+      "Built the Razorpay and RazorpayX refund and driver payout flows, with idempotency safeguards.",
+      "Contributed to a production security review and shipped the fixes. Helped deploy the marketing site on AWS.",
     ],
   },
   {
