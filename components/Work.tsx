@@ -42,17 +42,6 @@ const Work = () => (
                 </li>
               ))}
             </ul>
-            <figure className="mt-8 border-l-2 border-[#0a0a0a] pl-5">
-              <blockquote className="text-sm leading-relaxed text-[#2a2d33]">
-                &ldquo;{mestra.quote.text}&rdquo;
-              </blockquote>
-              <figcaption className="mt-3 text-xs text-[#4b5058]">
-                <span className="font-medium text-[#0a0a0a]">
-                  {mestra.quote.name}
-                </span>
-                , {mestra.quote.title}
-              </figcaption>
-            </figure>
           </div>
 
           <div className="grid grid-cols-3 items-start gap-3 sm:gap-4">

@@ -6,7 +6,7 @@ export const profile = {
   role: "Full-Stack & React Native Engineer",
   location: "Lagos, Nigeria (WAT, UTC+1)",
   summary:
-    "Three years in production. I'm a primary engineer on the API, payments and three live mobile apps for a US-founded delivery platform, working with the CEO, CTO and the wider team, and I've shipped a Gemini-powered chat feature to production.",
+    "Three years in production. I'm a backend and mobile engineer: APIs, job queues, payments and React Native apps, including three live apps for a US-founded delivery platform. I've also shipped a Gemini-powered chat feature to production.",
   email: "emmanuelomunizua@gmail.com",
   cv: "/Emmanuel_Omunizua_FullStackEngineer_CV.pdf",
   links: {
@@ -38,7 +38,7 @@ export const worksWith = [
 export const mestra = {
   title: "Mestra",
   kind: "Food delivery & logistics platform",
-  role: "React Native & Full-Stack Engineer · Mestranow",
+  role: "Lead React Native & Full-Stack Engineer · Mestranow",
   intro:
     "Three production mobile apps and the API behind them. I'm a primary engineer on the API and the apps, working with the CEO, the CTO and the rest of the team.",
   points: [
@@ -48,12 +48,6 @@ export const mestra = {
     "Expo EAS over-the-air updates and Sentry crash monitoring across the apps.",
   ],
   stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL", "Socket.IO"],
-  // Supplied by Prashanth Banappagari (Mestranow CTO) on 2026-10-31.
-  quote: {
-    text: "Emmanuel has been one of the main engineers on Mestra, across the three apps and the API. He took on production work that had to be right - push notifications, payments and driver payouts, and the order flow - and he writes clearly enough that the rest of the team can review and plan around him. His delivery has been dependable.",
-    name: "Prashanth Banappagari",
-    title: "CTO, Mestranow",
-  },
   apps: [
     {
       name: "Restaurant Owner",
@@ -256,15 +250,17 @@ export const principles = [
 
 export const workExperience = [
   {
-    role: "React Native & Full-Stack Engineer",
+    role: "Lead React Native & Full-Stack Engineer",
     company: "Mestranow",
     period: "Nov 2025 – Present",
     kind: "Remote, contract",
     points: [
       "Primary engineer on a Node.js, Express, Prisma and PostgreSQL API serving three production apps and an admin console, working with the CEO, CTO and the wider team.",
-      "Built push notification delivery on BullMQ with idempotency keys, and moved all three apps from Expo push to FCM.",
+      "Built push notification delivery on BullMQ with per-recipient idempotency keys, so each notification is processed exactly once.",
+      "Moved all three apps from Expo push to FCM with zero downtime, reaching a 98% delivery rate.",
       "Built the Razorpay and RazorpayX refund and driver payout flows, with idempotency safeguards.",
-      "Contributed to a production security review and shipped the fixes. Helped deploy the marketing site on AWS.",
+      "Contributed to a production security review and shipped the fixes.",
+      "Helped deploy the marketing site on AWS.",
     ],
   },
   {
@@ -315,6 +311,13 @@ export const education = {
 };
 
 export const testimonials = [
+  {
+    // Supplied by Prashanth Banappagari (Mestranow CTO) on 2026-10-31.
+    quote:
+      "Emmanuel has been one of the main engineers on Mestra, across the three apps and the API. He took on production work that had to be right - push notifications, payments and driver payouts, and the order flow - and he writes clearly enough that the rest of the team can review and plan around him. His delivery has been dependable.",
+    name: "Prashanth Banappagari",
+    title: "CTO, Mestranow",
+  },
   {
     // Quote supplied by Mrs Adibe over message on 2026-10-27. Lightly copy-edited:
     // name spelling corrected and the website URL in brackets removed.

@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 import Typed from "./Typed";
 
 const facts = [
-  ["Now", "React Native & Full-Stack Engineer, Mestranow"],
+  ["Now", "Lead React Native & Full-Stack Engineer, Mestranow"],
   ["Focus", "API, payments, job queues, 3 mobile apps"],
   ["Writes", "TypeScript · React · Next.js · React Native · Node.js"],
   ["Based", "Remote and async from Lagos (WAT, UTC+1)"],

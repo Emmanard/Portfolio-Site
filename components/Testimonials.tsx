@@ -15,9 +15,17 @@ const Testimonials = () => (
 
       <div className="mt-12 grid gap-6 md:grid-cols-2">
         {testimonials.map((t, i) => (
-          <Reveal key={t.name} delay={(i % 2) * 0.08}>
+          <Reveal
+            key={t.name}
+            delay={(i % 2) * 0.08}
+            className={i === 0 ? "md:col-span-2" : undefined}
+          >
             <figure className="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-7">
-              <blockquote className="flex-1 text-sm leading-relaxed text-[#d4d7dd]">
+              <blockquote
+                className={`flex-1 leading-relaxed text-[#d4d7dd] ${
+                  i === 0 ? "font-serif text-2xl sm:text-3xl" : "text-sm"
+                }`}
+              >
                 &ldquo;{t.quote}&rdquo;
               </blockquote>
               <figcaption className="mt-6 border-t border-white/10 pt-4">

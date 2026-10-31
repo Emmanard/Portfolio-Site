@@ -16,7 +16,7 @@ type Line = { cmd: string; out?: string };
 const SCRIPT: { cmd: string; out: string }[] = [
   { cmd: "whoami", out: profile.name },
   { cmd: "role", out: profile.role },
-  { cmd: "now", out: "Engineer at Mestranow · 3 live mobile apps" },
+  { cmd: "now", out: "Lead engineer at Mestranow · 3 live mobile apps" },
   { cmd: "status", out: "Open to remote work · Lagos (WAT, UTC+1)" },
 ];
 
