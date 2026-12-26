@@ -15,7 +15,7 @@ Live at https://emmanuel-omunizua.vercel.app
 | `data/index.ts` | **All the copy**: profile, projects, testimonials, experience |
 | `public/` | Images, logos, the CV PDF and the social preview image |
 
-Content comes from the CV (`public/Emmanuel_Omunizua_FullStackEngineer_CV.pdf`);
+Content comes from the CV (`public/Emmanuel_Omunizua_CV.pdf`);
 keep `data/index.ts` in sync with it.
 
 ## Editing content

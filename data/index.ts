@@ -1,14 +1,14 @@
 // All copy on the site comes from this file. Facts are taken from the CV
-// (public/Emmanuel_Omunizua_FullStackEngineer_CV.pdf); keep them in sync.
+// (public/Emmanuel_Omunizua_CV.pdf); keep them in sync.
 
 export const profile = {
   name: "Emmanuel Omunizua",
-  role: "Full-Stack & React Native Engineer",
+  role: "React Native & Full-Stack Engineer",
   location: "Lagos, Nigeria (WAT, UTC+1)",
   summary:
-    "Three years in production. I'm a primary engineer on the API and the apps for a US-founded delivery platform, working with the CEO, CTO, and the rest of the team, and I've had 50+ pull requests merged into open-source fintech and Stellar projects, from idempotent payments to a transactional outbox.",
+    "Three years in production. At Mestra I was a primary engineer on the API and the apps for a US-founded delivery platform. I've had 60+ pull requests merged into open-source fintech and Stellar projects, from idempotent payments to a transactional outbox.",
   email: "emmanuelomunizua@gmail.com",
-  cv: "/Emmanuel_Omunizua_FullStackEngineer_CV.pdf",
+  cv: "/Emmanuel_Omunizua_CV.pdf",
   links: {
     github: "https://github.com/Emmanard",
     linkedin: "https://www.linkedin.com/in/emmanuel-omunizua-80b380301",
@@ -38,11 +38,11 @@ export const worksWith = [
 export const mestra = {
   title: "Mestra",
   kind: "Food delivery & logistics platform",
-  role: "Lead React Native & Full-Stack Engineer · Mestranow",
+  role: "React Native & Full-Stack Engineer · Mestranow · Nov 2025 – Nov 2026",
   intro:
-    "Three production mobile apps, a Next.js admin console and the API behind all of them. I'm a primary engineer on the API and the apps, working with the CEO, CTO, and the rest of the team.",
+    "Three production mobile apps and the API behind them. I was a primary engineer on the API and the apps, working with the CEO, CTO, and the rest of the team. I also helped deploy the Next.js admin console and reviewed pull requests on it.",
   points: [
-    "Push delivery on BullMQ with per-recipient idempotency keys, so each FCM notification is processed exactly once.",
+    "Push delivery on BullMQ with per-recipient idempotency keys, so each FCM notification was processed exactly once.",
     "Order lifecycle as a server-enforced state machine, with live dispatch to drivers over Socket.IO.",
     "Exactly-once Razorpay and RazorpayX refunds and driver payouts.",
     "Expo EAS over-the-air updates and Sentry crash monitoring across the apps.",
@@ -75,7 +75,7 @@ export const projects = [
   {
     title: "Mestranow Landing Page",
     tag: "Web · Company site",
-    des: "Public landing site for Mestranow, the company behind the Mestra apps. I helped deploy it on AWS.",
+    des: "Public landing site for Mestranow, the company behind the Mestra apps. I helped deploy the public site on AWS. My redesign of the app's landing, login and sign-up screens later led to the site's redesign.",
     img: "/mestranow-landing.jpg",
     stack: ["AWS"],
     links: [{ label: "Live site", href: "https://mestranow.com/" }],
@@ -154,19 +154,21 @@ export const proof = [
     value: "0",
     label: "Double-bookings across 100+ concurrent sessions on EventWave",
   },
-  { value: "54", label: "Merged open-source pull requests across 11 projects" },
+  { value: "68", label: "Merged open-source pull requests across 13 projects" },
   { value: "65 → 90+", label: "Lighthouse score lifted on a client web app (Vorbtech)" },
 ];
 
-// Verified against GitHub (merged PRs by Emmanard, 2026-10-31): 54 merged PRs
-// into 11 other projects owned by 10 maintainers, 24 Apr to 20 Oct 2026.
+// Verified against GitHub (merged PRs by Emmanard, 2026-12-26): 73 merged PRs
+// into 13 other public projects owned by 12 maintainers, 24 Apr to 25 Dec 2026.
+// The site says 68: four Aframp PRs (1510-1513) repeat 1460-1463 on a second
+// branch, and sorolens 445 is an empty duplicate of 444.
 // Each description restates what the PR itself says it does.
 export const openSource = {
   stats: [
-    { value: "54", label: "merged pull requests" },
-    { value: "11", label: "open-source projects" },
-    { value: "10", label: "maintainers" },
-    { value: "Apr – Oct 2026", label: "all merged" },
+    { value: "68", label: "merged pull requests" },
+    { value: "13", label: "open-source projects" },
+    { value: "12", label: "maintainers" },
+    { value: "Apr – Dec 2026", label: "all merged" },
   ],
   allUrl:
     "https://github.com/search?q=author%3AEmmanard+is%3Apr+is%3Amerged&type=pullrequests",
@@ -189,11 +191,37 @@ export const openSource = {
           url: "https://github.com/sublime247/mobile-money/pull/2389",
         },
         {
+          title: "Single-use payment links without race conditions",
+          repo: "mobile-money",
+          description:
+            "Marks a one-time link as used in a single atomic database update, so two payers can't both redeem it. Expired links return 410 Gone.",
+          url: "https://github.com/sublime247/mobile-money/pull/2749",
+        },
+        {
           title: "Database pool health recovery",
           repo: "mobile-money",
           description:
             "Handles dropped Postgres connections and server restarts without crashing, draining dead connections and recovering the pool.",
           url: "https://github.com/sublime247/mobile-money/pull/2082",
+        },
+      ],
+    },
+    {
+      title: "Security",
+      items: [
+        {
+          title: "Google logins blocked under every country suffix",
+          repo: "dreamshift",
+          description:
+            "The filter that refuses to send Google, Gmail and YouTube logins to a server only knew the .com names. It now covers domains like google.de and youtube.com.br too.",
+          url: "https://github.com/dreamshiftdev/dreamshift/pull/6294",
+        },
+        {
+          title: "Safe off-site redirects",
+          repo: "Aframp",
+          description:
+            "Rejects javascript:, data:, non-HTTPS and credentialed URLs before the browser is sent off-site.",
+          url: "https://github.com/kellymusk/Aframp/pull/1262",
         },
       ],
     },
@@ -299,6 +327,13 @@ export const openSource = {
           url: "https://github.com/sorolens/sorolens/pull/454",
         },
         {
+          title: "Readable Stellar contract events",
+          repo: "sorolens",
+          description:
+            "Extends the Go indexer's decoder to vectors, maps and addresses, and stores decoded topics and values with each event.",
+          url: "https://github.com/sorolens/sorolens/pull/745",
+        },
+        {
           title: "OpenAPI spec generated from Zod schemas",
           repo: "mobile-money",
           description:
@@ -362,18 +397,19 @@ export const principles = [
   },
   {
     title: "Async by default.",
-    body: "Based in Lagos and working with US and India teams. Written updates and clear handoffs, with overlap for European and US hours.",
+    body: "Based in Lagos, and I've worked with US and India teams. Written updates and clear handoffs, with overlap for European and US hours.",
   },
 ];
 
 export const workExperience = [
   {
-    role: "Lead React Native & Full-Stack Engineer",
+    role: "React Native & Full-Stack Engineer",
     company: "Mestranow",
-    period: "Nov 2025 – Present",
+    period: "Nov 2025 – Nov 2026",
     kind: "Remote, contract",
     points: [
-      "Primary engineer on the Node.js, Express, Prisma and PostgreSQL API and the three production apps, working with the CEO, CTO, and the rest of the team.",
+      "Grew into the primary engineer on the API and the three apps.",
+      "Built on Node.js, Express, Prisma and PostgreSQL, working with the CEO, CTO, and the rest of the team.",
       "Moved all three apps from Expo push to FCM with zero downtime, reaching a 98% delivery rate.",
       "Contributed to a production security review and shipped the fixes.",
       "Helped deploy the marketing site on AWS.",
@@ -385,14 +421,13 @@ export const workExperience = [
     period: "May 2025 – Present",
     kind: "Remote",
     points: [
-      "Built a production gym chatbot on the Gemini API inside a React Native app, with session management and dynamic prompt engineering.",
-      "Server-rendered Next.js and TypeScript apps with GitHub Actions and Expo EAS pipelines; caching improved API performance by 40%.",
+      "Occasional client work: server-rendered Next.js and TypeScript apps with GitHub Actions and Expo EAS pipelines; caching improved API performance by 40%.",
     ],
   },
   {
     role: "Frontend Developer",
     company: "Vorbtech Innovative Solutions",
-    period: "Dec 2024 – May 2025",
+    period: "Nov 2024 – Jul 2025",
     kind: "Remote, contract",
     points: [
       "Lifted Lighthouse scores from 65 to 90+ through bundle optimization, lazy loading and code splitting.",
@@ -402,7 +437,7 @@ export const workExperience = [
   {
     role: "Mobile Development Intern",
     company: "Uleval Technology",
-    period: "Jun 2024 – Dec 2024",
+    period: "May – Dec 2024",
     kind: "Hybrid, Lagos",
     points: [
       "Cut video streaming latency on a React Native app from over 10 seconds to under 2 through caching, FFmpeg compression and CDN delivery.",
@@ -423,7 +458,7 @@ export const workExperience = [
 export const education = {
   degree: "B.Eng. Computer Engineering",
   school: "Caritas University, Enugu, Nigeria",
-  year: "2025",
+  year: "2026",
 };
 
 export const testimonials = [

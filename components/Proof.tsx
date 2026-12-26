@@ -38,8 +38,8 @@ const Proof = () => (
           ))}
         </p>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#9aa0a9]">
-          Merged work on payments, compliance and real-time systems in
-          fintech and Stellar projects. A selection is below, and every one
+          Merged work on payments, security, compliance and real-time systems,
+          mostly in fintech and Stellar projects. A selection is below, and every one
           links to its pull request.
         </p>
       </Reveal>
@@ -76,7 +76,7 @@ const Proof = () => (
             </section>
           </Reveal>
         ))}
-        <Reveal delay={0.08}>
+        <Reveal delay={0.08} className="md:col-span-2">
           <a
             href={openSource.allUrl}
             target="_blank"
@@ -88,7 +88,7 @@ const Proof = () => (
             </span>
             <span>
               <span className="block font-serif text-4xl">
-                See all 54 merged pull requests
+                See all merged pull requests
               </span>
               <span className="mt-2 block text-sm opacity-60">
                 Every one is public on GitHub ↗

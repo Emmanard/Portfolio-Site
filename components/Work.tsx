@@ -89,8 +89,8 @@ const Work = () => (
     <Reveal className="mt-16">
       <h3 className="font-serif text-3xl">More projects</h3>
       <p className="mt-2 text-sm text-[#4b5058]">
-        Smaller builds: company and client sites, plus full-stack and mobile
-        projects.
+        Smaller projects: company and client sites, plus full-stack and mobile
+        work.
       </p>
     </Reveal>
 

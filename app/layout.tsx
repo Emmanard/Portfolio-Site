@@ -11,9 +11,9 @@ const serif = Instrument_Serif({
   variable: "--font-serif",
 });
 
-const title = "Emmanuel Omunizua | Full-Stack & React Native Engineer";
+const title = "Emmanuel Omunizua | React Native & Full-Stack Engineer";
 const description =
-  "Full-stack and React Native engineer with three years in production. Primary engineer on the API and the apps for a US-founded delivery platform.";
+  "React Native and full-stack engineer with three years in production. At Mestra I was a primary engineer on the API and the apps for a US-founded delivery platform.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://emmanuel-omunizua.vercel.app"),
@@ -26,10 +26,10 @@ export const metadata: Metadata = {
     siteName: "Emmanuel Omunizua Portfolio",
     images: [
       {
-        url: "/og-image-v5.jpg",
+        url: "/og-image-v6.jpg",
         width: 1200,
         height: 630,
-        alt: "Emmanuel Omunizua — Full-Stack & React Native Engineer",
+        alt: "Emmanuel Omunizua — React Native & Full-Stack Engineer",
       },
     ],
     locale: "en_US",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/og-image-v5.jpg"],
+    images: ["/og-image-v6.jpg"],
   },
   icons: { icon: "/omini-logo.jpg" },
 };

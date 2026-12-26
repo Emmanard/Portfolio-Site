@@ -16,8 +16,8 @@ type Line = { cmd: string; out?: string };
 const SCRIPT: { cmd: string; out: string }[] = [
   { cmd: "whoami", out: profile.name },
   { cmd: "role", out: profile.role },
-  { cmd: "now", out: "Lead engineer at Mestranow · 3 live mobile apps" },
-  { cmd: "status", out: "Open to remote work · Lagos (WAT, UTC+1)" },
+  { cmd: "now", out: "Open to remote React Native and full-stack roles" },
+  { cmd: "where", out: "Lagos, Nigeria (WAT, UTC+1)" },
 ];
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));

@@ -22,8 +22,8 @@ const Testimonials = () => (
           >
             <figure className="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-7">
               <blockquote
-                className={`flex-1 leading-relaxed text-[#d4d7dd] ${
-                  i === 0 ? "font-serif text-2xl sm:text-3xl" : "text-sm"
+                className={`flex-1 font-serif text-2xl leading-[1.2] text-[#d4d7dd] ${
+                  i === 0 ? "sm:text-3xl" : ""
                 }`}
               >
                 &ldquo;{t.quote}&rdquo;
